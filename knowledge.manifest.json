@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0",
+  "kbVersion": "1.0.0",
+  "releasedAt": "2026-12-27T13:51:40Z",
+  "checksum": "091a8cecde0d76ff338cc199e7ed6192788629e561606a6d35cbab58a7f705bd",
+  "file": "knowledge.json",
+  "minApkVersion": "1.0.2",
+  "sourceCounts": {
+    "v27Projects": 6,
+    "v27Stores": 3,
+    "apkIngredients": 14,
+    "knowledgeRecords": 41
+  }
+}

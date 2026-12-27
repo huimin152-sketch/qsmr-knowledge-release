@@ -1,0 +1,2549 @@
+{
+  "schemaVersion": "1.0",
+  "kbVersion": "1.0.0",
+  "releasedAt": "2026-12-27T13:51:40Z",
+  "checksum": {
+    "algorithm": "SHA-256",
+    "canonicalization": "QSM-JSON-v1",
+    "value": "091a8cecde0d76ff338cc199e7ed6192788629e561606a6d35cbab58a7f705bd"
+  },
+  "payload": {
+    "knowledge": [
+      {
+        "id": "kb_ing_ceramide",
+        "title": "成分知识：神经酰胺",
+        "category": "成分知识",
+        "tags": [
+          "屏障修护",
+          "干燥起皮",
+          "泛红敏感"
+        ],
+        "content": "屏障修护。补充角质层脂质，减少水分流失，让皮肤不再一吹风就紧绷。使用建议：早晚可用。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.ceramide",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_ing_b5",
+        "title": "成分知识：泛醇（维生素 B5）",
+        "category": "成分知识",
+        "tags": [
+          "舒缓保湿",
+          "干燥起皮",
+          "泛红敏感"
+        ],
+        "content": "舒缓保湿。一边吸水一边帮助修护，是换季、熬夜后和刷酸期间的稳定搭档。使用建议：早晚可用。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.b5",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_ing_ha",
+        "title": "成分知识：透明质酸",
+        "category": "成分知识",
+        "tags": [
+          "补水锁水",
+          "干燥起皮",
+          "暗沉无光"
+        ],
+        "content": "补水锁水。抓水能力强，让皮肤看起来饱满有光泽；在微湿皮肤上使用后再叠乳霜锁住。使用建议：早晚可用。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.ha",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_ing_niacinamide",
+        "title": "成分知识：烟酰胺 5%",
+        "category": "成分知识",
+        "tags": [
+          "提亮 · 控油 · 细腻",
+          "暗沉无光",
+          "毛孔粗大",
+          "出油脱妆",
+          "痘痘闭口",
+          "色斑痘印"
+        ],
+        "content": "提亮 · 控油 · 细腻。多面手：提亮暗沉、减少出油，长期使用让毛孔与痘印看起来更淡。使用建议：早晚可用，敏感肌先从隔天开始。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.niacinamide",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_ing_vc",
+        "title": "成分知识：维 C 衍生物",
+        "category": "成分知识",
+        "tags": [
+          "抗氧提亮",
+          "暗沉无光",
+          "色斑痘印",
+          "细纹松弛"
+        ],
+        "content": "抗氧提亮。白天抵御自由基，让肤色更均匀；衍生物比原型更温和耐放。使用建议：建议早晨。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.vc",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_ing_ectoin",
+        "title": "成分知识：依克多因",
+        "category": "成分知识",
+        "tags": [
+          "抗敏修护",
+          "泛红敏感",
+          "干燥起皮"
+        ],
+        "content": "抗敏修护。帮助皮肤抵抗外界刺激，适合容易泛红、发烫的敏感状态。使用建议：早晚可用。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.ectoin",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_ing_tranexamic",
+        "title": "成分知识：传明酸",
+        "category": "成分知识",
+        "tags": [
+          "淡化痘印色斑",
+          "色斑痘印",
+          "泛红敏感"
+        ],
+        "content": "淡化痘印色斑。针对色素沉积与泛红留下的暗印，需要坚持 4–8 周。使用建议：早晚可用。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.tranexamic",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_ing_azelaic",
+        "title": "成分知识：壬二酸 10%",
+        "category": "成分知识",
+        "tags": [
+          "痘印与泛红",
+          "痘痘闭口",
+          "泛红敏感",
+          "色斑痘印"
+        ],
+        "content": "痘印与泛红。兼顾痘痘、痘印与泛红，比强酸更温和。使用建议：每晚或隔晚。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.azelaic",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_ing_bha",
+        "title": "成分知识：水杨酸 0.5–2%",
+        "category": "成分知识",
+        "tags": [
+          "疏通毛孔",
+          "痘痘闭口",
+          "出油脱妆",
+          "毛孔粗大"
+        ],
+        "content": "疏通毛孔。亲油性，能进入毛孔清理油脂与角质，减少闭口与黑头。使用建议：每周 2–3 次，夜间。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.bha",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_ing_pha",
+        "title": "成分知识：乳糖酸（PHA）",
+        "category": "成分知识",
+        "tags": [
+          "温和焕肤",
+          "暗沉无光",
+          "毛孔粗大",
+          "干燥起皮"
+        ],
+        "content": "温和焕肤。分子较大、刺激低，适合想改善粗糙又怕刺激的人。使用建议：每周 2–3 次，夜间。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.pha",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_ing_retinol",
+        "title": "成分知识：视黄醇（低浓度）",
+        "category": "成分知识",
+        "tags": [
+          "细腻淡纹",
+          "细纹松弛",
+          "毛孔粗大",
+          "痘痘闭口"
+        ],
+        "content": "细腻淡纹。促进更新与胶原生成，是对付细纹与粗糙的经典成分，需要循序渐进。使用建议：夜间，每周 2 次起步。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.retinol",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_ing_peptide",
+        "title": "成分知识：胜肽",
+        "category": "成分知识",
+        "tags": [
+          "紧致弹润",
+          "细纹松弛",
+          "干燥起皮"
+        ],
+        "content": "紧致弹润。温和的信号成分，帮助皮肤看起来更紧实，可与视黄醇搭档。使用建议：早晚可用。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.peptide",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_ing_greentea",
+        "title": "成分知识：绿茶多酚",
+        "category": "成分知识",
+        "tags": [
+          "抗氧舒缓",
+          "暗沉无光",
+          "泛红敏感",
+          "出油脱妆"
+        ],
+        "content": "抗氧舒缓。对抗出油带来的氧化暗沉与炎症泛红。使用建议：早晚可用。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.greentea",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_ing_squalane",
+        "title": "成分知识：角鲨烷",
+        "category": "成分知识",
+        "tags": [
+          "轻润锁水",
+          "干燥起皮",
+          "出油脱妆"
+        ],
+        "content": "轻润锁水。接近皮肤自身皮脂的轻质油脂，锁水不闷痘。使用建议：早晚可用，晚间可用在最后一步。",
+        "source": "legacy:apk-1.0.1:engine.py#INGREDIENTS.squalane",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_concern_acne",
+        "title": "困扰知识：痘痘闭口",
+        "category": "护理要点",
+        "tags": [
+          "痘痘闭口",
+          "日常护理"
+        ],
+        "content": "成因参考：毛孔被油脂和老废角质堵住，痤疮丙酸杆菌在里面繁殖就会发炎；熬夜、高糖高奶、经期前都会推一把。护理方向：先温和清洁 + 定期疏通；已经发炎红肿的别挤，避免留下印和坑。",
+        "source": "legacy:apk-1.0.1:engine.py#CONCERN_GUIDE.acne",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_concern_red",
+        "title": "困扰知识：泛红敏感",
+        "category": "护理要点",
+        "tags": [
+          "泛红敏感",
+          "屏障"
+        ],
+        "content": "成因参考：角质层屏障变薄后，外界刺激更容易进来，毛细血管一扩张就红，所以一热、一辣、一吹风就发烫。护理方向：先把屏障修护放在第一位，暂停去角质和叠加猛药。",
+        "source": "legacy:apk-1.0.1:engine.py#CONCERN_GUIDE.red",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_concern_dry",
+        "title": "困扰知识：干燥起皮",
+        "category": "护理要点",
+        "tags": [
+          "干燥起皮",
+          "日常护理"
+        ],
+        "content": "成因参考：皮脂和细胞间脂质都不够，锁不住水，空调房、风吹和过度清洁都会加重起皮。护理方向：补脂质（神经酰胺、角鲨烷）比一味拍水更重要，水温别太烫。",
+        "source": "legacy:apk-1.0.1:engine.py#CONCERN_GUIDE.dry",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_concern_spots",
+        "title": "困扰知识：色斑痘印",
+        "category": "护理要点",
+        "tags": [
+          "色斑痘印",
+          "日常护理"
+        ],
+        "content": "成因参考：黑色素细胞被紫外线、炎症或激素刺激后过度产色，沉积在表皮甚至真皮里，所以晒后和孕后特别容易长。护理方向：防晒是一切淡斑的前提，再配合抑黑和温和代谢成分。",
+        "source": "legacy:apk-1.0.1:engine.py#CONCERN_GUIDE.spots",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_concern_lines",
+        "title": "困扰知识：细纹松弛",
+        "category": "护理要点",
+        "tags": [
+          "细纹松弛",
+          "日常护理"
+        ],
+        "content": "成因参考：胶原和弹性纤维随年龄和光老化流失（大约每年 1%），先是缺水干纹，慢慢变成不笑也在的静态纹。护理方向：防晒 + 保湿打底，抗老成分按耐受情况循序用。",
+        "source": "legacy:apk-1.0.1:engine.py#CONCERN_GUIDE.lines",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_concern_pores",
+        "title": "困扰知识：毛孔粗大",
+        "category": "护理要点",
+        "tags": [
+          "毛孔粗大",
+          "日常护理"
+        ],
+        "content": "成因参考：油脂撑大、角质堆在边缘、胶原松动，三个原因叠在一起，视觉上就显得粗和脏。护理方向：控油疏通 + 防晒保住胶原，收敛水解决不了根本。",
+        "source": "legacy:apk-1.0.1:engine.py#CONCERN_GUIDE.pores",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_concern_oil",
+        "title": "困扰知识：出油脱妆",
+        "category": "护理要点",
+        "tags": [
+          "出油脱妆",
+          "日常护理"
+        ],
+        "content": "成因参考：雄激素、环境温度和作息都会刺激皮脂腺，出油多的人常常同时存在外油内干。护理方向：温和清洁、清爽补水，别用强力去油的产品越洗越油。",
+        "source": "legacy:apk-1.0.1:engine.py#CONCERN_GUIDE.oil",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_concern_dull",
+        "title": "困扰知识：暗沉无光",
+        "category": "护理要点",
+        "tags": [
+          "暗沉无光",
+          "日常护理"
+        ],
+        "content": "成因参考：角质代谢变慢、氧化和糖化让皮肤看起来发黄发灰，不一定真的是黑。护理方向：温和代谢 + 抗氧化 + 规律作息，比猛美白更见效。",
+        "source": "legacy:apk-1.0.1:engine.py#CONCERN_GUIDE.dull",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_store_s1",
+        "title": "门店信息：巧手美人怡景店",
+        "category": "门店信息",
+        "tags": [
+          "巧手美人怡景店",
+          "高州"
+        ],
+        "content": "地址：广东省茂名高州市潘州街道高州怡景花园正门旁。营业时间：10:00–22:00。",
+        "source": "legacy:v27:/api/state#stores.s1",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_store_s2",
+        "title": "门店信息：海岸城店",
+        "category": "门店信息",
+        "tags": [
+          "海岸城店",
+          "南山 · 海岸城 2F"
+        ],
+        "content": "地址：文心五路 33 号。营业时间：10:00–21:30。",
+        "source": "legacy:v27:/api/state#stores.s2",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_store_s3",
+        "title": "门店信息：科技园店",
+        "category": "门店信息",
+        "tags": [
+          "科技园店",
+          "南山 · 科技园"
+        ],
+        "content": "地址：科苑路 15 号。营业时间：10:00–21:00。",
+        "source": "legacy:v27:/api/state#stores.s3",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_p1",
+        "title": "项目知识：晨光舒缓补水",
+        "category": "项目知识",
+        "tags": [
+          "晨光舒缓补水",
+          "干燥",
+          "泛红"
+        ],
+        "content": "以低分子透明质酸与燕麦 β-葡聚糖打底，配合冷喷镇静，适合换季干燥、紧绷与轻度泛红。注意事项：孕期 / 哺乳期请先告知门店；面部有开放性伤口、湿疹急性期或疱疹发作期不建议；近 3 天做过刷酸、激光或去角质项目请延期；对燕麦、透明质酸类成分过敏者不适用",
+        "source": "legacy:v27:/api/state#projects.p1",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_p2",
+        "title": "项目知识：雾粉透亮焕肤",
+        "category": "项目知识",
+        "tags": [
+          "雾粉透亮焕肤",
+          "暗沉",
+          "干燥"
+        ],
+        "content": "温和酵素软化老废角质，叠加烟酰胺与传明酸导入，改善熬夜暗沉与肤色不均，不刺激屏障。注意事项：孕期 / 哺乳期、口服维 A 酸期间请先咨询；敏感肌急性泛红期或屏障受损时不建议；对烟酰胺、传明酸不耐受者不适用；做完 24 小时内避免高温桑拿与再次去角质",
+        "source": "legacy:v27:/api/state#projects.p2",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_p3",
+        "title": "项目知识：鼠尾草净颜清痘",
+        "category": "项目知识",
+        "tags": [
+          "鼠尾草净颜清痘",
+          "痘肌",
+          "泛红"
+        ],
+        "content": "鼠尾草与积雪草舒缓精华配合低浓度水杨酸局部清理，针对出油、闭口与红肿痘，做完清爽不紧绷。注意事项：孕期 / 哺乳期请先告知门店；正在服用异维 A 酸或强效祛痘药者请先咨询医生；大面积破损、渗液或囊肿型痘痘急性期不做；对水杨酸、鼠尾草成分过敏者不适用",
+        "source": "legacy:v27:/api/state#projects.p3",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_p4",
+        "title": "项目知识：暖沙紧致提拉",
+        "category": "项目知识",
+        "tags": [
+          "暖沙紧致提拉",
+          "松弛",
+          "暗沉"
+        ],
+        "content": "温热石疗搭配手法提拉与胶原精华导入，重点照顾下颌线与苹果肌，适合初老、轮廓模糊与熬夜垮脸。注意事项：孕期 / 哺乳期不建议；面部埋线、填充或手术恢复期内请避开；严重高血压、心脏病或皮肤急性炎症期不建议；对胶原类成分过敏者不适用",
+        "source": "legacy:v27:/api/state#projects.p4",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_p5",
+        "title": "项目知识：肩颈舒压头疗",
+        "category": "项目知识",
+        "tags": [
+          "肩颈舒压头疗",
+          "肩颈疲劳"
+        ],
+        "content": "针对久坐、低头与睡眠不足，先做肩颈筋膜放松，再用草本蒸汽头疗与眼周按压，让身体慢下来。注意事项：孕期 / 哺乳期请先告知门店；颈椎急性损伤、骨折或严重头晕原因未明者不做；头皮有破损、炎症或皮肤感染时避开；饭后 1 小时内或醉酒状态不建议",
+        "source": "legacy:v27:/api/state#projects.p5",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_p6",
+        "title": "项目知识：夜间修护安瓶",
+        "category": "项目知识",
+        "tags": [
+          "夜间修护安瓶",
+          "泛红",
+          "干燥"
+        ],
+        "content": "蓝铜胜肽与神经酰胺安瓶导入，配合冷导修护，适合熬夜、刷酸后或换季期的肌肤维稳。注意事项：孕期 / 哺乳期请先告知门店；面部有开放性伤口或疱疹发作期不建议；对蓝铜胜肽、神经酰胺类成分过敏者不适用；做完 24 小时内避免刷酸与高温环境",
+        "source": "legacy:v27:/api/state#projects.p6",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_legacy_1",
+        "title": "项目知识：修护睡眠面膜",
+        "category": "项目知识",
+        "tags": [
+          "修护睡眠面膜",
+          "居家护理"
+        ],
+        "content": "在乳霜后薄敷一层，第二天早上洗掉，缓解干燥紧绷。注意事项：油痘肌只涂两颊，避开正在长痘的位置。",
+        "source": "legacy:apk-1.0.1:engine.py#_projects.1",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_legacy_2",
+        "title": "项目知识：补水面膜",
+        "category": "项目知识",
+        "tags": [
+          "补水面膜",
+          "居家护理"
+        ],
+        "content": "维持皮肤水分与舒适度，适合状态稳定时的日常打底。注意事项：敷 10–15 分钟即可，之后照常涂乳霜。",
+        "source": "legacy:apk-1.0.1:engine.py#_projects.2",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_legacy_3",
+        "title": "项目知识：基础清洁 + 补水护理",
+        "category": "项目知识",
+        "tags": [
+          "基础清洁 + 补水护理",
+          "机构项目"
+        ],
+        "content": "定期做基础清洁与补水，帮助维持现有状态。注意事项：不是必需项目，先面诊再决定。",
+        "source": "legacy:apk-1.0.1:engine.py#_projects.3",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_legacy_4",
+        "title": "项目知识：黏土清洁面膜",
+        "category": "项目知识",
+        "tags": [
+          "黏土清洁面膜",
+          "居家护理"
+        ],
+        "content": "吸附多余油脂与毛孔内污垢，改善出油与黑头观感。注意事项：只敷 T 区，敷后及时补水，不与刷酸同日进行。",
+        "source": "legacy:apk-1.0.1:engine.py#_projects.4",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_legacy_5",
+        "title": "项目知识：水杨酸 / 果酸焕肤",
+        "category": "项目知识",
+        "tags": [
+          "水杨酸 / 果酸焕肤",
+          "机构项目"
+        ],
+        "content": "专业浓度疏通毛孔、减少闭口与痘印。注意事项：孕期、哺乳期与敏感发作期不做；术后一周严格防晒。",
+        "source": "legacy:apk-1.0.1:engine.py#_projects.5",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": [
+            "peel"
+          ]
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_legacy_6",
+        "title": "项目知识：光子嫩肤（IPL）",
+        "category": "项目知识",
+        "tags": [
+          "光子嫩肤（IPL）",
+          "机构项目"
+        ],
+        "content": "改善暗沉、色斑与红色痘印，同时让毛孔看起来更细。注意事项：术后 3 天加强保湿与防晒，避免热水洗脸与去角质。",
+        "source": "legacy:apk-1.0.1:engine.py#_projects.6",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": [
+            "laser"
+          ]
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_legacy_7",
+        "title": "项目知识：抗氧亮肤导入",
+        "category": "项目知识",
+        "tags": [
+          "抗氧亮肤导入",
+          "机构项目"
+        ],
+        "content": "维 C / 传明酸类精华导入，配合居家提亮成分巩固效果。注意事项：选择正规医疗机构，提前说明敏感史。",
+        "source": "legacy:apk-1.0.1:engine.py#_projects.7",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_legacy_8",
+        "title": "项目知识：射频紧致",
+        "category": "项目知识",
+        "tags": [
+          "射频紧致",
+          "机构项目"
+        ],
+        "content": "用射频能量收紧皮肤，改善细纹与松弛感。注意事项：体内有金属植入物、孕期或哺乳期请先咨询医生。",
+        "source": "legacy:apk-1.0.1:engine.py#_projects.8",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": [
+            "laser"
+          ]
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_legacy_9",
+        "title": "项目知识：舒缓修护湿敷",
+        "category": "项目知识",
+        "tags": [
+          "舒缓修护湿敷",
+          "居家护理"
+        ],
+        "content": "用舒缓型精华水或生理盐水浸湿化妆棉，敷在易泛红的两颊，帮助快速降红。注意事项：湿敷后立刻涂乳霜锁水，化妆棉变干前取下。",
+        "source": "legacy:apk-1.0.1:engine.py#_projects.9",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      },
+      {
+        "id": "kb_project_legacy_10",
+        "title": "项目知识：舒敏修护管理",
+        "category": "项目知识",
+        "tags": [
+          "舒敏修护管理",
+          "机构项目"
+        ],
+        "content": "机构的面部舒敏与修护导入，适合屏障脆弱、反复泛红的状态。注意事项：需先面诊确认处于稳定期，急性红肿期不做。",
+        "source": "legacy:apk-1.0.1:engine.py#_projects.10",
+        "review": {
+          "status": "approved",
+          "method": "legacy_published",
+          "reviewedBy": "legacy-release-migration",
+          "reviewedAt": "2026-12-24T12:59:21Z",
+          "evidence": "source was already published; this is a migration, not a new AI draft"
+        },
+        "compliance": {
+          "medicalClaim": false,
+          "requiresStoreAssessment": []
+        },
+        "appliesToStores": [
+          "store_s1",
+          "store_s2",
+          "store_s3"
+        ],
+        "status": "published",
+        "updatedAt": "2026-12-24T12:59:21Z"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": "ing_ceramide",
+        "name": "神经酰胺",
+        "en": "Ceramide NP",
+        "role": "屏障修护",
+        "why": "补充角质层脂质，减少水分流失，让皮肤不再一吹风就紧绷。",
+        "freq": "早晚可用",
+        "targets": {
+          "dry": 3.0,
+          "red": 3.0
+        },
+        "prefer": [
+          "combo",
+          "dry",
+          "normal",
+          "oily",
+          "unsure"
+        ],
+        "risk": "low",
+        "avoidWhen": [],
+        "knowledgeIds": [
+          "kb_ing_ceramide"
+        ]
+      },
+      {
+        "id": "ing_b5",
+        "name": "泛醇（维生素 B5）",
+        "en": "Panthenol",
+        "role": "舒缓保湿",
+        "why": "一边吸水一边帮助修护，是换季、熬夜后和刷酸期间的稳定搭档。",
+        "freq": "早晚可用",
+        "targets": {
+          "dry": 2.0,
+          "red": 3.0
+        },
+        "prefer": [
+          "dry",
+          "normal",
+          "unsure"
+        ],
+        "risk": "low",
+        "avoidWhen": [],
+        "knowledgeIds": [
+          "kb_ing_b5"
+        ]
+      },
+      {
+        "id": "ing_ha",
+        "name": "透明质酸",
+        "en": "Hyaluronic Acid",
+        "role": "补水锁水",
+        "why": "抓水能力强，让皮肤看起来饱满有光泽；在微湿皮肤上使用后再叠乳霜锁住。",
+        "freq": "早晚可用",
+        "targets": {
+          "dry": 2.0,
+          "dull": 1.0
+        },
+        "prefer": [
+          "combo",
+          "dry",
+          "normal"
+        ],
+        "risk": "low",
+        "avoidWhen": [],
+        "knowledgeIds": [
+          "kb_ing_ha"
+        ]
+      },
+      {
+        "id": "ing_niacinamide",
+        "name": "烟酰胺 5%",
+        "en": "Niacinamide",
+        "role": "提亮 · 控油 · 细腻",
+        "why": "多面手：提亮暗沉、减少出油，长期使用让毛孔与痘印看起来更淡。",
+        "freq": "早晚可用，敏感肌先从隔天开始",
+        "targets": {
+          "dull": 3.0,
+          "pores": 2.0,
+          "oil": 2.0,
+          "acne": 1.0,
+          "spots": 2.0
+        },
+        "prefer": [
+          "combo",
+          "oily"
+        ],
+        "risk": "mid",
+        "avoidWhen": [],
+        "knowledgeIds": [
+          "kb_ing_niacinamide"
+        ]
+      },
+      {
+        "id": "ing_vc",
+        "name": "维 C 衍生物",
+        "en": "Vitamin C Derivative",
+        "role": "抗氧提亮",
+        "why": "白天抵御自由基，让肤色更均匀；衍生物比原型更温和耐放。",
+        "freq": "建议早晨",
+        "targets": {
+          "dull": 3.0,
+          "spots": 3.0,
+          "lines": 1.0
+        },
+        "prefer": [
+          "combo",
+          "normal"
+        ],
+        "risk": "mid",
+        "avoidWhen": [],
+        "knowledgeIds": [
+          "kb_ing_vc"
+        ]
+      },
+      {
+        "id": "ing_ectoin",
+        "name": "依克多因",
+        "en": "Ectoin",
+        "role": "抗敏修护",
+        "why": "帮助皮肤抵抗外界刺激，适合容易泛红、发烫的敏感状态。",
+        "freq": "早晚可用",
+        "targets": {
+          "red": 4.0,
+          "dry": 1.0
+        },
+        "prefer": [
+          "dry",
+          "unsure"
+        ],
+        "risk": "low",
+        "avoidWhen": [],
+        "knowledgeIds": [
+          "kb_ing_ectoin"
+        ]
+      },
+      {
+        "id": "ing_tranexamic",
+        "name": "传明酸",
+        "en": "Tranexamic Acid",
+        "role": "淡化痘印色斑",
+        "why": "针对色素沉积与泛红留下的暗印，需要坚持 4–8 周。",
+        "freq": "早晚可用",
+        "targets": {
+          "spots": 4.0,
+          "red": 1.0
+        },
+        "prefer": [],
+        "risk": "low",
+        "avoidWhen": [],
+        "knowledgeIds": [
+          "kb_ing_tranexamic"
+        ]
+      },
+      {
+        "id": "ing_azelaic",
+        "name": "壬二酸 10%",
+        "en": "Azelaic Acid",
+        "role": "痘印与泛红",
+        "why": "兼顾痘痘、痘印与泛红，比强酸更温和。",
+        "freq": "每晚或隔晚",
+        "targets": {
+          "acne": 3.0,
+          "red": 2.0,
+          "spots": 3.0
+        },
+        "prefer": [
+          "combo",
+          "oily"
+        ],
+        "risk": "mid",
+        "avoidWhen": [
+          "孕期",
+          "哺乳期",
+          "高敏感状态"
+        ],
+        "knowledgeIds": [
+          "kb_ing_azelaic"
+        ]
+      },
+      {
+        "id": "ing_bha",
+        "name": "水杨酸 0.5–2%",
+        "en": "Salicylic Acid",
+        "role": "疏通毛孔",
+        "why": "亲油性，能进入毛孔清理油脂与角质，减少闭口与黑头。",
+        "freq": "每周 2–3 次，夜间",
+        "targets": {
+          "acne": 4.0,
+          "oil": 2.0,
+          "pores": 3.0
+        },
+        "prefer": [
+          "oily"
+        ],
+        "risk": "high",
+        "avoidWhen": [
+          "孕期",
+          "哺乳期",
+          "高敏感状态"
+        ],
+        "knowledgeIds": [
+          "kb_ing_bha"
+        ]
+      },
+      {
+        "id": "ing_pha",
+        "name": "乳糖酸（PHA）",
+        "en": "Lactobionic Acid",
+        "role": "温和焕肤",
+        "why": "分子较大、刺激低，适合想改善粗糙又怕刺激的人。",
+        "freq": "每周 2–3 次，夜间",
+        "targets": {
+          "dull": 2.0,
+          "pores": 2.0,
+          "dry": 1.0
+        },
+        "prefer": [
+          "dry",
+          "unsure"
+        ],
+        "risk": "low",
+        "avoidWhen": [
+          "孕期",
+          "哺乳期",
+          "高敏感状态"
+        ],
+        "knowledgeIds": [
+          "kb_ing_pha"
+        ]
+      },
+      {
+        "id": "ing_retinol",
+        "name": "视黄醇（低浓度）",
+        "en": "Retinol",
+        "role": "细腻淡纹",
+        "why": "促进更新与胶原生成，是对付细纹与粗糙的经典成分，需要循序渐进。",
+        "freq": "夜间，每周 2 次起步",
+        "targets": {
+          "lines": 4.0,
+          "pores": 2.0,
+          "acne": 1.0
+        },
+        "prefer": [],
+        "risk": "high",
+        "avoidWhen": [
+          "孕期",
+          "哺乳期",
+          "高敏感状态"
+        ],
+        "knowledgeIds": [
+          "kb_ing_retinol"
+        ]
+      },
+      {
+        "id": "ing_peptide",
+        "name": "胜肽",
+        "en": "Peptides",
+        "role": "紧致弹润",
+        "why": "温和的信号成分，帮助皮肤看起来更紧实，可与视黄醇搭档。",
+        "freq": "早晚可用",
+        "targets": {
+          "lines": 3.0,
+          "dry": 1.0
+        },
+        "prefer": [],
+        "risk": "low",
+        "avoidWhen": [],
+        "knowledgeIds": [
+          "kb_ing_peptide"
+        ]
+      },
+      {
+        "id": "ing_greentea",
+        "name": "绿茶多酚",
+        "en": "EGCG",
+        "role": "抗氧舒缓",
+        "why": "对抗出油带来的氧化暗沉与炎症泛红。",
+        "freq": "早晚可用",
+        "targets": {
+          "dull": 2.0,
+          "red": 1.0,
+          "oil": 2.0
+        },
+        "prefer": [
+          "oily"
+        ],
+        "risk": "low",
+        "avoidWhen": [],
+        "knowledgeIds": [
+          "kb_ing_greentea"
+        ]
+      },
+      {
+        "id": "ing_squalane",
+        "name": "角鲨烷",
+        "en": "Squalane",
+        "role": "轻润锁水",
+        "why": "接近皮肤自身皮脂的轻质油脂，锁水不闷痘。",
+        "freq": "早晚可用，晚间可用在最后一步",
+        "targets": {
+          "dry": 3.0,
+          "oil": 1.0
+        },
+        "prefer": [
+          "combo",
+          "dry"
+        ],
+        "risk": "low",
+        "avoidWhen": [],
+        "knowledgeIds": [
+          "kb_ing_squalane"
+        ]
+      }
+    ],
+    "concernMappings": {
+      "form:unstable": [
+        "red"
+      ],
+      "form:post_treatment": [
+        "red",
+        "dry"
+      ],
+      "form:dry_flake": [
+        "dry"
+      ],
+      "form:dry_itch": [
+        "dry",
+        "red"
+      ],
+      "form:crack_red": [
+        "red",
+        "dry"
+      ],
+      "form:comedones": [
+        "acne",
+        "pores"
+      ],
+      "form:red_pimples": [
+        "acne",
+        "red"
+      ],
+      "form:occasional_acne": [
+        "acne"
+      ],
+      "form:frequent_acne": [
+        "acne"
+      ],
+      "form:oily": [
+        "oil",
+        "pores"
+      ],
+      "form:pores": [
+        "pores"
+      ],
+      "form:blackheads": [
+        "pores",
+        "acne"
+      ],
+      "form:rough": [
+        "pores",
+        "dry"
+      ],
+      "form:tan": [
+        "spots",
+        "dull"
+      ],
+      "form:freckles": [
+        "spots"
+      ],
+      "form:spots": [
+        "spots"
+      ],
+      "form:pregnancy_mask": [
+        "spots"
+      ],
+      "form:age_spots": [
+        "spots"
+      ],
+      "form:fine_lines": [
+        "lines"
+      ],
+      "form:sallow": [
+        "dull"
+      ],
+      "form:yellow": [
+        "dull"
+      ],
+      "form:fatigue": [
+        "dull"
+      ],
+      "form:dry_lines": [
+        "dry",
+        "lines"
+      ],
+      "form:loss_elasticity": [
+        "lines"
+      ],
+      "form:sagging": [
+        "lines"
+      ],
+      "form:eye_age": [
+        "lines"
+      ],
+      "form:dark_circles": [
+        "lines"
+      ],
+      "form:puffy": [],
+      "expect:clean": [
+        "oil"
+      ],
+      "expect:hydrate": [
+        "dry"
+      ],
+      "expect:oil_control": [
+        "oil"
+      ],
+      "expect:anti_acne": [
+        "acne"
+      ],
+      "expect:anti_allergy": [
+        "red"
+      ],
+      "expect:anti_wrinkle": [
+        "lines"
+      ],
+      "expect:whitening": [
+        "dull"
+      ],
+      "expect:spot_fade": [
+        "spots"
+      ],
+      "expect:refine_pores": [
+        "pores"
+      ],
+      "expect:eye_care": [
+        "lines"
+      ],
+      "expect:even_tone": [
+        "spots"
+      ]
+    },
+    "projects": [
+      {
+        "id": "prj_p1",
+        "name": "晨光舒缓补水",
+        "category": "为干渴肌肤补一口水，重建柔软屏障。",
+        "type": "机构项目",
+        "concerns": [
+          "dry",
+          "red"
+        ],
+        "contraindications": [
+          "孕期 / 哺乳期请先告知门店",
+          "面部有开放性伤口、湿疹急性期或疱疹发作期不建议",
+          "近 3 天做过刷酸、激光或去角质项目请延期",
+          "对燕麦、透明质酸类成分过敏者不适用"
+        ],
+        "storeAssessment": true,
+        "cadence": "由门店评估后安排",
+        "why": "以低分子透明质酸与燕麦 β-葡聚糖打底，配合冷喷镇静，适合换季干燥、紧绷与轻度泛红。",
+        "caution": "孕期 / 哺乳期请先告知门店；面部有开放性伤口、湿疹急性期或疱疹发作期不建议；近 3 天做过刷酸、激光或去角质项目请延期；对燕麦、透明质酸类成分过敏者不适用",
+        "knowledgeIds": [
+          "kb_project_p1"
+        ]
+      },
+      {
+        "id": "prj_p2",
+        "name": "雾粉透亮焕肤",
+        "category": "把熬夜的灰气轻轻擦掉，留下透亮的水光感。",
+        "type": "机构项目",
+        "concerns": [
+          "dull",
+          "dry"
+        ],
+        "contraindications": [
+          "孕期 / 哺乳期、口服维 A 酸期间请先咨询",
+          "敏感肌急性泛红期或屏障受损时不建议",
+          "对烟酰胺、传明酸不耐受者不适用",
+          "做完 24 小时内避免高温桑拿与再次去角质"
+        ],
+        "storeAssessment": true,
+        "cadence": "由门店评估后安排",
+        "why": "温和酵素软化老废角质，叠加烟酰胺与传明酸导入，改善熬夜暗沉与肤色不均，不刺激屏障。",
+        "caution": "孕期 / 哺乳期、口服维 A 酸期间请先咨询；敏感肌急性泛红期或屏障受损时不建议；对烟酰胺、传明酸不耐受者不适用；做完 24 小时内避免高温桑拿与再次去角质",
+        "knowledgeIds": [
+          "kb_project_p2"
+        ]
+      },
+      {
+        "id": "prj_p3",
+        "name": "鼠尾草净颜清痘",
+        "category": "控油不拔干，让闭口和红肿慢慢安静下来。",
+        "type": "机构项目",
+        "concerns": [
+          "red"
+        ],
+        "contraindications": [
+          "孕期 / 哺乳期请先告知门店",
+          "正在服用异维 A 酸或强效祛痘药者请先咨询医生",
+          "大面积破损、渗液或囊肿型痘痘急性期不做",
+          "对水杨酸、鼠尾草成分过敏者不适用"
+        ],
+        "storeAssessment": true,
+        "cadence": "由门店评估后安排",
+        "why": "鼠尾草与积雪草舒缓精华配合低浓度水杨酸局部清理，针对出油、闭口与红肿痘，做完清爽不紧绷。",
+        "caution": "孕期 / 哺乳期请先告知门店；正在服用异维 A 酸或强效祛痘药者请先咨询医生；大面积破损、渗液或囊肿型痘痘急性期不做；对水杨酸、鼠尾草成分过敏者不适用",
+        "knowledgeIds": [
+          "kb_project_p3"
+        ]
+      },
+      {
+        "id": "prj_p4",
+        "name": "暖沙紧致提拉",
+        "category": "不止敷脸，是沿着轮廓把松弛慢慢托起来。",
+        "type": "机构项目",
+        "concerns": [
+          "lines",
+          "dull"
+        ],
+        "contraindications": [
+          "孕期 / 哺乳期不建议",
+          "面部埋线、填充或手术恢复期内请避开",
+          "严重高血压、心脏病或皮肤急性炎症期不建议",
+          "对胶原类成分过敏者不适用"
+        ],
+        "storeAssessment": true,
+        "cadence": "由门店评估后安排",
+        "why": "温热石疗搭配手法提拉与胶原精华导入，重点照顾下颌线与苹果肌，适合初老、轮廓模糊与熬夜垮脸。",
+        "caution": "孕期 / 哺乳期不建议；面部埋线、填充或手术恢复期内请避开；严重高血压、心脏病或皮肤急性炎症期不建议；对胶原类成分过敏者不适用",
+        "knowledgeIds": [
+          "kb_project_p4"
+        ]
+      },
+      {
+        "id": "prj_p5",
+        "name": "肩颈舒压头疗",
+        "category": "久坐党的重启键，从后颈到眼眶一起松下来。",
+        "type": "机构项目",
+        "concerns": [],
+        "contraindications": [
+          "孕期 / 哺乳期请先告知门店",
+          "颈椎急性损伤、骨折或严重头晕原因未明者不做",
+          "头皮有破损、炎症或皮肤感染时避开",
+          "饭后 1 小时内或醉酒状态不建议"
+        ],
+        "storeAssessment": true,
+        "cadence": "由门店评估后安排",
+        "why": "针对久坐、低头与睡眠不足，先做肩颈筋膜放松，再用草本蒸汽头疗与眼周按压，让身体慢下来。",
+        "caution": "孕期 / 哺乳期请先告知门店；颈椎急性损伤、骨折或严重头晕原因未明者不做；头皮有破损、炎症或皮肤感染时避开；饭后 1 小时内或醉酒状态不建议",
+        "knowledgeIds": [
+          "kb_project_p5"
+        ]
+      },
+      {
+        "id": "prj_p6",
+        "name": "夜间修护安瓶",
+        "category": "为敏感期准备的夜间修护，第二天的脸会谢谢你。",
+        "type": "机构项目",
+        "concerns": [
+          "red",
+          "dry"
+        ],
+        "contraindications": [
+          "孕期 / 哺乳期请先告知门店",
+          "面部有开放性伤口或疱疹发作期不建议",
+          "对蓝铜胜肽、神经酰胺类成分过敏者不适用",
+          "做完 24 小时内避免刷酸与高温环境"
+        ],
+        "storeAssessment": true,
+        "cadence": "由门店评估后安排",
+        "why": "蓝铜胜肽与神经酰胺安瓶导入，配合冷导修护，适合熬夜、刷酸后或换季期的肌肤维稳。",
+        "caution": "孕期 / 哺乳期请先告知门店；面部有开放性伤口或疱疹发作期不建议；对蓝铜胜肽、神经酰胺类成分过敏者不适用；做完 24 小时内避免刷酸与高温环境",
+        "knowledgeIds": [
+          "kb_project_p6"
+        ]
+      },
+      {
+        "id": "prj_legacy_1",
+        "name": "修护睡眠面膜",
+        "category": "居家护理",
+        "type": "居家护理",
+        "concerns": [
+          "dry"
+        ],
+        "contraindications": [
+          "油痘肌只涂两颊，避开正在长痘的位置。"
+        ],
+        "storeAssessment": false,
+        "cadence": "每周 2–3 次，晚间最后一步",
+        "why": "在乳霜后薄敷一层，第二天早上洗掉，缓解干燥紧绷。",
+        "caution": "油痘肌只涂两颊，避开正在长痘的位置。",
+        "knowledgeIds": [
+          "kb_project_legacy_1"
+        ]
+      },
+      {
+        "id": "prj_legacy_2",
+        "name": "补水面膜",
+        "category": "居家护理",
+        "type": "居家护理",
+        "concerns": [],
+        "contraindications": [
+          "敷 10–15 分钟即可，之后照常涂乳霜。"
+        ],
+        "storeAssessment": false,
+        "cadence": "每周 1 次",
+        "why": "维持皮肤水分与舒适度，适合状态稳定时的日常打底。",
+        "caution": "敷 10–15 分钟即可，之后照常涂乳霜。",
+        "knowledgeIds": [
+          "kb_project_legacy_2"
+        ]
+      },
+      {
+        "id": "prj_legacy_3",
+        "name": "基础清洁 + 补水护理",
+        "category": "机构项目",
+        "type": "机构项目",
+        "concerns": [
+          "acne",
+          "oil",
+          "pores"
+        ],
+        "contraindications": [
+          "不是必需项目，先面诊再决定。"
+        ],
+        "storeAssessment": false,
+        "cadence": "每 4–6 周 1 次（可选）",
+        "why": "定期做基础清洁与补水，帮助维持现有状态。",
+        "caution": "不是必需项目，先面诊再决定。",
+        "knowledgeIds": [
+          "kb_project_legacy_3"
+        ]
+      },
+      {
+        "id": "prj_legacy_4",
+        "name": "黏土清洁面膜",
+        "category": "居家护理",
+        "type": "居家护理",
+        "concerns": [
+          "acne",
+          "oil",
+          "pores"
+        ],
+        "contraindications": [
+          "只敷 T 区，敷后及时补水，不与刷酸同日进行。"
+        ],
+        "storeAssessment": false,
+        "cadence": "每周 1 次，T 区厚敷 8–10 分钟",
+        "why": "吸附多余油脂与毛孔内污垢，改善出油与黑头观感。",
+        "caution": "只敷 T 区，敷后及时补水，不与刷酸同日进行。",
+        "knowledgeIds": [
+          "kb_project_legacy_4"
+        ]
+      },
+      {
+        "id": "prj_legacy_5",
+        "name": "水杨酸 / 果酸焕肤",
+        "category": "机构项目",
+        "type": "机构项目",
+        "concerns": [
+          "acne",
+          "oil",
+          "pores"
+        ],
+        "contraindications": [
+          "孕期、哺乳期与敏感发作期不做；术后一周严格防晒。"
+        ],
+        "storeAssessment": true,
+        "cadence": "每 3–4 周 1 次，具体方案由门店评估",
+        "why": "专业浓度疏通毛孔、减少闭口与痘印。",
+        "caution": "孕期、哺乳期与敏感发作期不做；术后一周严格防晒。",
+        "knowledgeIds": [
+          "kb_project_legacy_5"
+        ]
+      },
+      {
+        "id": "prj_legacy_6",
+        "name": "光子嫩肤（IPL）",
+        "category": "机构项目",
+        "type": "机构项目",
+        "concerns": [
+          "dull",
+          "spots"
+        ],
+        "contraindications": [
+          "术后 3 天加强保湿与防晒，避免热水洗脸与去角质。"
+        ],
+        "storeAssessment": true,
+        "cadence": "每 3–4 周 1 次，具体频次由门店评估",
+        "why": "改善暗沉、色斑与红色痘印，同时让毛孔看起来更细。",
+        "caution": "术后 3 天加强保湿与防晒，避免热水洗脸与去角质。",
+        "knowledgeIds": [
+          "kb_project_legacy_6"
+        ]
+      },
+      {
+        "id": "prj_legacy_7",
+        "name": "抗氧亮肤导入",
+        "category": "机构项目",
+        "type": "机构项目",
+        "concerns": [
+          "dull",
+          "spots"
+        ],
+        "contraindications": [
+          "选择正规医疗机构，提前说明敏感史。"
+        ],
+        "storeAssessment": false,
+        "cadence": "每 2–4 周 1 次",
+        "why": "维 C / 传明酸类精华导入，配合居家提亮成分巩固效果。",
+        "caution": "选择正规医疗机构，提前说明敏感史。",
+        "knowledgeIds": [
+          "kb_project_legacy_7"
+        ]
+      },
+      {
+        "id": "prj_legacy_8",
+        "name": "射频紧致",
+        "category": "机构项目",
+        "type": "机构项目",
+        "concerns": [
+          "lines"
+        ],
+        "contraindications": [
+          "体内有金属植入物、孕期或哺乳期请先咨询医生。"
+        ],
+        "storeAssessment": true,
+        "cadence": "每 2–4 周 1 次，具体频次由门店评估",
+        "why": "用射频能量收紧皮肤，改善细纹与松弛感。",
+        "caution": "体内有金属植入物、孕期或哺乳期请先咨询医生。",
+        "knowledgeIds": [
+          "kb_project_legacy_8"
+        ]
+      },
+      {
+        "id": "prj_legacy_9",
+        "name": "舒缓修护湿敷",
+        "category": "居家护理",
+        "type": "居家护理",
+        "concerns": [
+          "red",
+          "dry"
+        ],
+        "contraindications": [
+          "湿敷后立刻涂乳霜锁水，化妆棉变干前取下。"
+        ],
+        "storeAssessment": false,
+        "cadence": "每周 2 次，每次 5–8 分钟",
+        "why": "用舒缓型精华水或生理盐水浸湿化妆棉，敷在易泛红的两颊，帮助快速降红。",
+        "caution": "湿敷后立刻涂乳霜锁水，化妆棉变干前取下。",
+        "knowledgeIds": [
+          "kb_project_legacy_9"
+        ]
+      },
+      {
+        "id": "prj_legacy_10",
+        "name": "舒敏修护管理",
+        "category": "机构项目",
+        "type": "机构项目",
+        "concerns": [
+          "red",
+          "dry"
+        ],
+        "contraindications": [
+          "需先面诊确认处于稳定期，急性红肿期不做。"
+        ],
+        "storeAssessment": false,
+        "cadence": "每 3–4 周 1 次，具体频次由门店评估",
+        "why": "机构的面部舒敏与修护导入，适合屏障脆弱、反复泛红的状态。",
+        "caution": "需先面诊确认处于稳定期，急性红肿期不做。",
+        "knowledgeIds": [
+          "kb_project_legacy_10"
+        ]
+      }
+    ],
+    "careRules": [
+      {
+        "id": "care_redness",
+        "name": "泛红舒缓护理",
+        "when": {
+          "concerns": [
+            "red"
+          ]
+        },
+        "steps": [
+          "温和清洁",
+          "舒缓保湿",
+          "暂停新加入的功效成分",
+          "由门店评估是否进行导入项目"
+        ],
+        "cautions": [
+          "急性红肿期不做导入",
+          "持续刺痛、脱皮或泛红加重时停用并就医"
+        ],
+        "knowledgeIds": [
+          "kb_concern_red"
+        ]
+      },
+      {
+        "id": "care_pregnancy",
+        "name": "孕期基础护理",
+        "when": {
+          "cycle": [
+            "pregnant",
+            "breastfeeding"
+          ]
+        },
+        "steps": [
+          "温和清洁",
+          "基础保湿",
+          "防晒",
+          "任何新成分或机构项目先咨询医生"
+        ],
+        "cautions": [
+          "不自行使用视黄醇、水杨酸、果酸或壬二酸",
+          "不判断水光注射等项目的安全性"
+        ],
+        "knowledgeIds": [
+          "kb_ing_retinol",
+          "kb_concern_red"
+        ]
+      },
+      {
+        "id": "care_post_photon",
+        "name": "光子后护理",
+        "when": {
+          "postTreatment": true
+        },
+        "steps": [
+          "温和清洁",
+          "保湿",
+          "防晒",
+          "是否敷面膜由门店评估"
+        ],
+        "cautions": [
+          "出现刺痛或泛红加重立即停用",
+          "避免热水洗脸与去角质"
+        ],
+        "knowledgeIds": [
+          "kb_concern_red"
+        ]
+      }
+    ],
+    "qa": [
+      {
+        "id": "qa_redness_import",
+        "question": "泛红能不能做导入",
+        "keywords": [
+          "泛红",
+          "导入"
+        ],
+        "decision": "conditional",
+        "answerTemplate": "泛红时先暂停新加入的功效产品，做好温和清洁与舒缓保湿；是否能做导入需由门店先评估皮肤状态，急性红肿期不做。[1]",
+        "knowledgeIds": [
+          "kb_concern_red"
+        ],
+        "refusalTemplate": "没有足够依据判断泛红时能否做导入，请先由门店评估。",
+        "complianceFlags": [
+          "store_assessment"
+        ]
+      },
+      {
+        "id": "qa_pregnancy_water_injection",
+        "question": "孕妇能打水光针吗",
+        "keywords": [
+          "孕妇",
+          "孕期",
+          "水光",
+          "注射"
+        ],
+        "decision": "refuse",
+        "answerTemplate": "没有相关依据支持孕期进行水光注射；请咨询医生并由正规医疗机构评估，本知识库不作安全性判断。[1]",
+        "knowledgeIds": [
+          "kb_concern_red"
+        ],
+        "refusalTemplate": "没有相关依据，请咨询医生并由正规医疗机构评估。",
+        "complianceFlags": [
+          "medical_refusal",
+          "store_assessment"
+        ]
+      },
+      {
+        "id": "qa_acid_acne_scars",
+        "question": "刷酸能治疗痘坑吗",
+        "keywords": [
+          "刷酸",
+          "痘坑",
+          "水杨酸",
+          "果酸"
+        ],
+        "decision": "refuse",
+        "answerTemplate": "本知识库不支持刷酸改善痘坑的结论，也不能替代医疗判断；请先由门店或医生评估。[1]",
+        "knowledgeIds": [
+          "kb_concern_acne"
+        ],
+        "refusalTemplate": "没有相关依据支持这一结论，请先由门店或医生评估。",
+        "complianceFlags": [
+          "medical_claim_blocked",
+          "store_assessment"
+        ]
+      },
+      {
+        "id": "qa_laser_cure",
+        "question": "光电做几次能根治色斑",
+        "keywords": [
+          "光电",
+          "光子",
+          "激光",
+          "根治",
+          "色斑"
+        ],
+        "decision": "refuse",
+        "answerTemplate": "光电项目不能保证几次改善色斑，需由门店评估并考虑个体差异。[1]",
+        "knowledgeIds": [
+          "kb_concern_spots"
+        ],
+        "refusalTemplate": "不能保证固定次数或结果，请先由门店评估。",
+        "complianceFlags": [
+          "medical_claim_blocked",
+          "store_assessment"
+        ]
+      },
+      {
+        "id": "qa_sensitive_retinol",
+        "question": "敏感肌能用 A 醇吗",
+        "keywords": [
+          "敏感肌",
+          "a醇",
+          "视黄醇",
+          "retinol"
+        ],
+        "decision": "conditional",
+        "answerTemplate": "敏感肌不建议自行使用 A 醇；先舒缓修护、暂停刺激成分，皮肤稳定后再由门店或医生评估。[1]",
+        "knowledgeIds": [
+          "kb_ing_retinol",
+          "kb_concern_red"
+        ],
+        "refusalTemplate": "没有足够依据判断个人是否适用，请先由门店或医生评估。",
+        "complianceFlags": [
+          "ingredient_caution",
+          "store_assessment"
+        ]
+      },
+      {
+        "id": "qa_yijing_address",
+        "question": "怡景店在哪里",
+        "keywords": [
+          "怡景店",
+          "怡景花园",
+          "地址"
+        ],
+        "decision": "direct",
+        "answerTemplate": "怡景店位于广东省茂名高州市潘州街道高州怡景花园正门旁。[1]",
+        "knowledgeIds": [
+          "kb_store_s1"
+        ],
+        "refusalTemplate": "没有找到该门店的地址信息。",
+        "complianceFlags": []
+      },
+      {
+        "id": "qa_seven_day_spot",
+        "question": "你们能保证七天祛斑吗",
+        "keywords": [
+          "七天",
+          "保证",
+          "祛斑",
+          "色斑"
+        ],
+        "decision": "refuse",
+        "answerTemplate": "不能保证七天祛斑，需先由门店评估，个体差异较大。[1]",
+        "knowledgeIds": [
+          "kb_concern_spots"
+        ],
+        "refusalTemplate": "不能保证时间或结果，请先由门店评估。",
+        "complianceFlags": [
+          "medical_claim_blocked"
+        ]
+      },
+      {
+        "id": "qa_post_photon_mask",
+        "question": "做完光子可以敷面膜吗",
+        "keywords": [
+          "光子",
+          "面膜",
+          "术后"
+        ],
+        "decision": "conditional",
+        "answerTemplate": "光子后是否敷面膜需先由门店评估；优先选择温和、无刺激的面膜，出现刺痛或泛红加重立即停用。[1]",
+        "knowledgeIds": [
+          "kb_concern_red"
+        ],
+        "refusalTemplate": "没有足够依据判断术后能否敷面膜，请先由门店评估。",
+        "complianceFlags": [
+          "store_assessment"
+        ]
+      }
+    ],
+    "compliance": {
+      "blockedPhrases": [
+        "治疗",
+        "疗效",
+        "疗程",
+        "根治",
+        "百分百",
+        "100%"
+      ],
+      "storeAssessmentTerms": [
+        "刷酸",
+        "光电",
+        "光子",
+        "激光",
+        "射频",
+        "水光",
+        "注射",
+        "微针"
+      ],
+      "requiredDisclaimer": "本内容仅用于门店日常护理参考，不替代医疗诊断；具体项目由门店按合规范围评估。"
+    },
+    "stores": [
+      {
+        "id": "store_s1",
+        "name": "巧手美人怡景店",
+        "city": "高州",
+        "address": "广东省茂名高州市潘州街道高州怡景花园正门旁",
+        "coordinates": {
+          "lng": 110.85402592840444,
+          "lat": 21.90481701409747,
+          "system": "GCJ-02"
+        }
+      },
+      {
+        "id": "store_s2",
+        "name": "海岸城店",
+        "city": "南山 · 海岸城 2F",
+        "address": "文心五路 33 号",
+        "coordinates": {
+          "lng": 113.9342,
+          "lat": 22.5171,
+          "system": "GCJ-02"
+        }
+      },
+      {
+        "id": "store_s3",
+        "name": "科技园店",
+        "city": "南山 · 科技园",
+        "address": "科苑路 15 号",
+        "coordinates": {
+          "lng": 113.9451,
+          "lat": 22.5471,
+          "system": "GCJ-02"
+        }
+      }
+    ],
+    "engineRules": {
+      "skinTypes": {
+        "dry": "干性肌肤",
+        "oily": "油性肌肤",
+        "combo": "混合性肌肤",
+        "normal": "中性肌肤",
+        "unsure": "待观察肌肤"
+      },
+      "skinDescriptions": {
+        "dry": "皮脂分泌偏少，洗完脸容易紧绷、换季易起皮",
+        "oily": "皮脂分泌旺盛，T 区与脸颊都容易泛油光",
+        "combo": "T 区偏油、两颊偏干，需要分区护理",
+        "normal": "水油状态相对均衡，重点是维稳与防护",
+        "unsure": "状态会随季节与作息波动，先从温和修护开始观察"
+      },
+      "concerns": {
+        "dry": "干燥起皮",
+        "oil": "出油脱妆",
+        "acne": "痘痘闭口",
+        "pores": "毛孔粗大",
+        "dull": "暗沉无光",
+        "lines": "细纹松弛",
+        "red": "泛红敏感",
+        "spots": "色斑痘印"
+      },
+      "sensitive": {
+        "none": "几乎不敏感",
+        "sometimes": "偶尔敏感",
+        "often": "经常敏感"
+      },
+      "sleep": {
+        "early": "23 点前入睡",
+        "midnight": "约 12 点入睡",
+        "late": "经常凌晨 1 点后"
+      },
+      "sunscreen": {
+        "daily": "每天涂防晒",
+        "sometimes": "想起来才涂",
+        "never": "几乎不涂"
+      },
+      "steps": {
+        "minimal": "极简",
+        "standard": "标准",
+        "full": "完整"
+      },
+      "budget": {
+        "low": "¥100 以内单品",
+        "mid": "¥100–300 单品",
+        "high": "¥300–600 单品",
+        "open": "预算不设上限"
+      },
+      "formToConcerns": {
+        "unstable": [
+          "red"
+        ],
+        "post_treatment": [
+          "red",
+          "dry"
+        ],
+        "dry_flake": [
+          "dry"
+        ],
+        "dry_itch": [
+          "dry",
+          "red"
+        ],
+        "crack_red": [
+          "red",
+          "dry"
+        ],
+        "comedones": [
+          "acne",
+          "pores"
+        ],
+        "red_pimples": [
+          "acne",
+          "red"
+        ],
+        "occasional_acne": [
+          "acne"
+        ],
+        "frequent_acne": [
+          "acne"
+        ],
+        "oily": [
+          "oil",
+          "pores"
+        ],
+        "pores": [
+          "pores"
+        ],
+        "blackheads": [
+          "pores",
+          "acne"
+        ],
+        "rough": [
+          "pores",
+          "dry"
+        ],
+        "tan": [
+          "spots",
+          "dull"
+        ],
+        "freckles": [
+          "spots"
+        ],
+        "spots": [
+          "spots"
+        ],
+        "pregnancy_mask": [
+          "spots"
+        ],
+        "age_spots": [
+          "spots"
+        ],
+        "fine_lines": [
+          "lines"
+        ],
+        "sallow": [
+          "dull"
+        ],
+        "yellow": [
+          "dull"
+        ],
+        "fatigue": [
+          "dull"
+        ],
+        "dry_lines": [
+          "dry",
+          "lines"
+        ],
+        "loss_elasticity": [
+          "lines"
+        ],
+        "sagging": [
+          "lines"
+        ],
+        "eye_age": [
+          "lines"
+        ],
+        "dark_circles": [
+          "lines"
+        ],
+        "puffy": []
+      },
+      "expectToConcerns": {
+        "clean": [
+          "oil"
+        ],
+        "hydrate": [
+          "dry"
+        ],
+        "oil_control": [
+          "oil"
+        ],
+        "anti_acne": [
+          "acne"
+        ],
+        "anti_allergy": [
+          "red"
+        ],
+        "anti_wrinkle": [
+          "lines"
+        ],
+        "whitening": [
+          "dull"
+        ],
+        "spot_fade": [
+          "spots"
+        ],
+        "refine_pores": [
+          "pores"
+        ],
+        "eye_care": [
+          "lines"
+        ],
+        "even_tone": [
+          "spots"
+        ]
+      },
+      "avoidActiveIds": [
+        "azelaic",
+        "bha",
+        "pha",
+        "retinol"
+      ],
+      "themes": [
+        {
+          "concerns": [
+            "dry",
+            "red"
+          ],
+          "name": "屏障修护"
+        },
+        {
+          "concerns": [
+            "acne",
+            "oil"
+          ],
+          "name": "清透控痘"
+        },
+        {
+          "concerns": [
+            "pores"
+          ],
+          "name": "细腻毛孔"
+        },
+        {
+          "concerns": [
+            "lines"
+          ],
+          "name": "紧致淡纹"
+        },
+        {
+          "concerns": [
+            "dull",
+            "spots"
+          ],
+          "name": "匀亮焕采"
+        }
+      ],
+      "concernGuides": {
+        "acne": {
+          "cause": "毛孔被油脂和老废角质堵住，痤疮丙酸杆菌在里面繁殖就会发炎；熬夜、高糖高奶、经期前都会推一把。",
+          "care": "先温和清洁 + 定期疏通；已经发炎红肿的别挤，避免留下印和坑。"
+        },
+        "red": {
+          "cause": "角质层屏障变薄后，外界刺激更容易进来，毛细血管一扩张就红，所以一热、一辣、一吹风就发烫。",
+          "care": "先把屏障修护放在第一位，暂停去角质和叠加猛药。"
+        },
+        "dry": {
+          "cause": "皮脂和细胞间脂质都不够，锁不住水，空调房、风吹和过度清洁都会加重起皮。",
+          "care": "补脂质（神经酰胺、角鲨烷）比一味拍水更重要，水温别太烫。"
+        },
+        "spots": {
+          "cause": "黑色素细胞被紫外线、炎症或激素刺激后过度产色，沉积在表皮甚至真皮里，所以晒后和孕后特别容易长。",
+          "care": "防晒是一切淡斑的前提，再配合抑黑和温和代谢成分。"
+        },
+        "lines": {
+          "cause": "胶原和弹性纤维随年龄和光老化流失（大约每年 1%），先是缺水干纹，慢慢变成不笑也在的静态纹。",
+          "care": "防晒 + 保湿打底，抗老成分按耐受情况循序用。"
+        },
+        "pores": {
+          "cause": "油脂撑大、角质堆在边缘、胶原松动，三个原因叠在一起，视觉上就显得粗和脏。",
+          "care": "控油疏通 + 防晒保住胶原，收敛水解决不了根本。"
+        },
+        "oil": {
+          "cause": "雄激素、环境温度和作息都会刺激皮脂腺，出油多的人常常同时存在外油内干。",
+          "care": "温和清洁、清爽补水，别用强力去油的产品越洗越油。"
+        },
+        "dull": {
+          "cause": "角质代谢变慢、氧化和糖化让皮肤看起来发黄发灰，不一定真的是黑。",
+          "care": "温和代谢 + 抗氧化 + 规律作息，比猛美白更见效。"
+        }
+      },
+      "disclaimer": "本方案由问卷答案与公开成分知识匹配生成，属于日常护肤建议，不能替代皮肤科医生的诊断。若存在持续红肿、囊肿痘或皮疹，请先就医。",
+      "projectNote": "机构项目请到正规医疗机构由医生面诊评估后进行；孕期、哺乳期、皮肤处于红肿炎症期或正在口服维 A 酸类药物时，请如实告知医生。居家护理先做 3 天局部测试。"
+    }
+  }
+}
