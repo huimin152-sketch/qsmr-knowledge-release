@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
-  "kbVersion": "1.0.0",
-  "releasedAt": "2026-12-27T13:51:40Z",
-  "checksum": "091a8cecde0d76ff338cc199e7ed6192788629e561606a6d35cbab58a7f705bd",
+  "kbVersion": "1.0.1",
+  "releasedAt": "2026-12-27T14:04:13Z",
+  "checksum": "f6c20389cf1676423a306a0516d288d6a92bdca6663971ce64e869f1f2e472ef",
   "file": "knowledge.json",
   "minApkVersion": "1.0.2",
   "sourceCounts": {

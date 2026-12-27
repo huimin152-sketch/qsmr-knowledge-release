@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0",
-  "kbVersion": "1.0.0",
-  "releasedAt": "2026-12-27T13:51:40Z",
+  "kbVersion": "1.0.1",
+  "releasedAt": "2026-12-27T14:04:13Z",
   "checksum": {
     "algorithm": "SHA-256",
     "canonicalization": "QSM-JSON-v1",
-    "value": "091a8cecde0d76ff338cc199e7ed6192788629e561606a6d35cbab58a7f705bd"
+    "value": "f6c20389cf1676423a306a0516d288d6a92bdca6663971ce64e869f1f2e472ef"
   },
   "payload": {
     "knowledge": [
@@ -1013,7 +1013,9 @@
         },
         "compliance": {
           "medicalClaim": false,
-          "requiresStoreAssessment": []
+          "requiresStoreAssessment": [
+            "other"
+          ]
         },
         "appliesToStores": [
           "store_s1",
@@ -1133,7 +1135,9 @@
         },
         "compliance": {
           "medicalClaim": false,
-          "requiresStoreAssessment": []
+          "requiresStoreAssessment": [
+            "other"
+          ]
         },
         "appliesToStores": [
           "store_s1",
@@ -1222,7 +1226,9 @@
         },
         "compliance": {
           "medicalClaim": false,
-          "requiresStoreAssessment": []
+          "requiresStoreAssessment": [
+            "other"
+          ]
         },
         "appliesToStores": [
           "store_s1",
@@ -1859,7 +1865,7 @@
         "contraindications": [
           "不是必需项目，先面诊再决定。"
         ],
-        "storeAssessment": false,
+        "storeAssessment": true,
         "cadence": "每 4–6 周 1 次（可选）",
         "why": "定期做基础清洁与补水，帮助维持现有状态。",
         "caution": "不是必需项目，先面诊再决定。",
@@ -1941,7 +1947,7 @@
         "contraindications": [
           "选择正规医疗机构，提前说明敏感史。"
         ],
-        "storeAssessment": false,
+        "storeAssessment": true,
         "cadence": "每 2–4 周 1 次",
         "why": "维 C / 传明酸类精华导入，配合居家提亮成分巩固效果。",
         "caution": "选择正规医疗机构，提前说明敏感史。",
@@ -2000,7 +2006,7 @@
         "contraindications": [
           "需先面诊确认处于稳定期，急性红肿期不做。"
         ],
-        "storeAssessment": false,
+        "storeAssessment": true,
         "cadence": "每 3–4 周 1 次，具体频次由门店评估",
         "why": "机构的面部舒敏与修护导入，适合屏障脆弱、反复泛红的状态。",
         "caution": "需先面诊确认处于稳定期，急性红肿期不做。",
